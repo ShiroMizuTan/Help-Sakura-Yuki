@@ -10,6 +10,7 @@ export const routes = Object.fromEntries([
   ["/guide/economy.html", { loader: () => import(/* webpackChunkName: "guide_economy.html" */"F:/Documents/Default Project/namachoko-docs/docs/guide/economy.md"), meta: {"title":"经济流转"} }],
   ["/guide/feedback.html", { loader: () => import(/* webpackChunkName: "guide_feedback.html" */"F:/Documents/Default Project/namachoko-docs/docs/guide/feedback.md"), meta: {"title":"反馈"} }],
   ["/guide/greetings.html", { loader: () => import(/* webpackChunkName: "guide_greetings.html" */"F:/Documents/Default Project/namachoko-docs/docs/guide/greetings.md"), meta: {"title":"问候语管理"} }],
+  ["/guide/group.html", { loader: () => import(/* webpackChunkName: "guide_group.html" */"F:/Documents/Default Project/namachoko-docs/docs/guide/group.md"), meta: {"title":"跨平台群绑定"} }],
   ["/guide/guessgame.html", { loader: () => import(/* webpackChunkName: "guide_guessgame.html" */"F:/Documents/Default Project/namachoko-docs/docs/guide/guessgame.md"), meta: {"title":"猜大小"} }],
   ["/guide/help.html", { loader: () => import(/* webpackChunkName: "guide_help.html" */"F:/Documents/Default Project/namachoko-docs/docs/guide/help.md"), meta: {"title":"帮助与呼叫"} }],
   ["/guide/holodori.html", { loader: () => import(/* webpackChunkName: "guide_holodori.html" */"F:/Documents/Default Project/namachoko-docs/docs/guide/holodori.md"), meta: {"title":"Holodori / hololive 偶像资料"} }],
