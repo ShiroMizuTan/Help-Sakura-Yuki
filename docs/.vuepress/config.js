@@ -37,9 +37,16 @@ export default defineUserConfig({
           { text: '更新日志', link: '/guide/changelog' },
         ],
       },
+      { text: '网页端', link: '/guide/web' },
     ],
     sidebar: [
       { text: '介绍', link: '/' },
+      {
+        text: '网页端',
+        children: [
+          '/guide/web',
+        ],
+      },
       {
         text: '基础功能',
         children: [

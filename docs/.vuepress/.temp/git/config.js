@@ -1,5 +1,5 @@
-import { GitContributors } from "F:/Documents/Default Project/namachoko-docs/node_modules/@vuepress/plugin-git/dist/client/components/GitContributors.js";
-import { GitChangelog } from "F:/Documents/Default Project/namachoko-docs/node_modules/@vuepress/plugin-git/dist/client/components/GitChangelog.js";
+import { GitContributors } from "I:/Help-Sakura-Yuki/node_modules/@vuepress/plugin-git/dist/client/components/GitContributors.js";
+import { GitChangelog } from "I:/Help-Sakura-Yuki/node_modules/@vuepress/plugin-git/dist/client/components/GitChangelog.js";
 
 export default {
   enhance: ({ app }) => {
